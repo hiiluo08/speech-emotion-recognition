@@ -1,0 +1,48 @@
+# Dataset - RAVDESS audio files
+data/Audio_Speech_Actors_01-24/
+
+# Pre-extracted features (large binary files)
+features/*
+!features/README-features.md
+
+# Legacy monolithic notebook
+audio-sentiment-analysis.ipynb
+
+# Report and slides
+report/
+slides/
+
+# Saved models
+models/*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
